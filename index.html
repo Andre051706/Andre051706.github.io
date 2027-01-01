@@ -296,11 +296,9 @@ document.querySelectorAll(".shot").forEach(b => b.addEventListener("click", () =
 lightbox.addEventListener("click", e => { if (e.target === lightbox) lightbox.close(); });
 </script>
 <script>
-const resumeURL = "Andre_Anderson_Resume_with_Portfolio.pdf";
+
 document.getElementById("rv-download").href = resumeURL;
-const resumeBytes = Uint8Array.from(atob(resumePDF.split(",")[1]), c => c.charCodeAt(0));
-const resumeURL = URL.createObjectURL(new Blob([resumeBytes], { type: "application/pdf" }));
-document.getElementById("rv-download").href = resumeURL;
+
 
 // Web résumé: opens at #view-resume, so the link can be shared and Back closes it.
 const dialog = document.getElementById("resume-dialog");
